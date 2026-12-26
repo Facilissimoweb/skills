@@ -23,14 +23,14 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Ciao, sono Teresa.' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
         { type: 'topic', label: 'Lavori scelti', to: 'work' },
         { type: 'fact', text: 'MTR Design' },
         { type: 'topic', label: 'MTR Design', to: 'years' },
         { type: 'topic', label: 'Scrivimi', to: 'hello' },
         { type: 'wave', f: 5 },
         { type: 'fact', text: 'Design + Codice' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Cavo telefonico arancione' }
+        { type: 'photo', src: 'art/p3.jpg', alt: 'Cavo telefonico arancione' }
       ]
     },
 
@@ -43,12 +43,12 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Chi sono' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'fact', text: 'M. Teresa Rogani' },
         { type: 'topic', label: 'Pocket Tape', to: 'tape' },
         { type: 'wave', f: 5 },
         { type: 'topic', label: 'Laboratorio', to: 'off' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
         { type: 'fact', text: 'Portfolio indipendente' },
         { type: 'fact', text: 'MTR Design' }
       ]
@@ -63,14 +63,14 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Metodo' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Prova un ritmo', to: 'tape' },
         { type: 'fact', text: 'Tab + Invio' },
         { type: 'topic', label: 'Note tecniche', to: 'notes' },
         { type: 'topic', label: 'Stack', to: 'stack' },
         { type: 'wave', f: 5 },
         { type: 'fact', text: 'Design + Codice' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' }
+        { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' }
       ]
     },
 
@@ -86,7 +86,7 @@ window.PORTFOLIO_DATA = {
         { type: 'control', kind: 'buttons' },
         { type: 'control', kind: 'play' },
         { type: 'stepper', kind: 'tempo' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Come funziona', to: 'notes' },
         { type: 'fact', text: 'Web Audio' },
         { type: 'topic', label: 'Lavori scelti', to: 'work' },
@@ -123,10 +123,10 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Lavori scelti' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Pocket Tape', to: 'tape' },
         { type: 'topic', label: 'Kickflip', to: 'skate' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater in salto' },
+        { type: 'photo', src: 'art/p2.jpg', alt: 'Skater in salto' },
         { type: 'topic', label: 'Signal', to: 'wave' },
         { type: 'wave', f: 5 },
         { type: 'fact', text: 'Demo live' },
@@ -146,7 +146,7 @@ window.PORTFOLIO_DATA = {
         { type: 'control', kind: 'board' },
         { type: 'control', kind: 'jump' },
         { type: 'control', kind: 'landings' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater in salto' },
+        { type: 'photo', src: 'art/p2.jpg', alt: 'Skater in salto' },
         { type: 'topic', label: 'Leggi la nota', to: 'spring' },
         { type: 'fact', text: '480 ms' },
         { type: 'topic', label: 'Lavori scelti', to: 'work' },
@@ -184,7 +184,7 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Ritmi stabili' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'fact', text: '125 ms' },
         { type: 'topic', label: 'Suonalo', to: 'tape' },
         { type: 'wave', f: 5 },
@@ -205,7 +205,7 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Atterraggio netto' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater in salto' },
+        { type: 'photo', src: 'art/p2.jpg', alt: 'Skater in salto' },
         { type: 'fact', text: '480 ms' },
         { type: 'topic', label: 'Provalo', to: 'skate' },
         { type: 'code', text: 'exp(−d × t)' },
@@ -232,7 +232,7 @@ window.PORTFOLIO_DATA = {
         { type: 'topic', label: 'Stack', to: 'stack' },
         { type: 'topic', label: 'Progetti', to: 'work' },
         { type: 'fact', text: 'Riferimenti' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' }
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' }
       ],
       configured: {
         article: [
@@ -248,7 +248,7 @@ window.PORTFOLIO_DATA = {
           { type: 'topic', label: 'Lavori scelti', to: 'work' },
           { type: 'topic', label: 'Contatti', to: 'hello' },
           { type: 'fact', text: 'Codice sorgente' },
-          { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+          { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
           { type: 'fact', text: 'MTR Design' }
         ]
       }
@@ -263,10 +263,10 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'MTR Design' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
         { type: 'fact', text: 'M. Teresa Rogani' },
         { type: 'topic', label: 'Lavori scelti', to: 'work' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Scrivimi', to: 'hello' },
         { type: 'fact', text: 'Spazio indipendente' },
         { type: 'topic', label: 'Stack', to: 'stack' },
@@ -283,14 +283,14 @@ window.PORTFOLIO_DATA = {
       ],
       blocks: [
         { type: 'title', text: 'Laboratorio' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Cavo telefonico arancione' },
+        { type: 'photo', src: 'art/p3.jpg', alt: 'Cavo telefonico arancione' },
         { type: 'fact', text: 'Ispirazioni' },
         { type: 'topic', label: 'Suona il loop', to: 'tape' },
         { type: 'wave', f: 5 },
         { type: 'topic', label: 'Chi sono', to: 'about' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'fact', text: 'MTR Design' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' }
+        { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' }
       ]
     },
 
@@ -307,9 +307,9 @@ window.PORTFOLIO_DATA = {
         { type: 'field', kind: 'message' },
         { type: 'submit' },
         { type: 'status' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Cavo telefonico arancione' },
+        { type: 'photo', src: 'art/p3.jpg', alt: 'Cavo telefonico arancione' },
         { type: 'fact', text: 'MTR Design' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'photo', src: 'art/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
         { type: 'wave', f: 5 }
       ]
     }
