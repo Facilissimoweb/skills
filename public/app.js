@@ -6,7 +6,7 @@
     'pink', 'blue', 'paper', 'green', 'orange', 'paper',
     'pink', 'green', 'blue', 'orange', 'pink', 'paper', 'blue'
   ];
-  var INTRO_MARKS = ['M', '✳', 'K', 'O', '/', '01', '+', '02', '≋', '03', '•', '×', '!'];
+  var INTRO_MARKS = ['M', '✳', 'T', 'R', '/', '01', '+', '02', '≋', '03', '•', '×', '!'];
   var COL_GROUPS = [
     [0, 1],
     [2, 3, 4],
@@ -114,7 +114,7 @@
   function startClock() {
     var clockEl = document.getElementById('london-clock');
     if (!clockEl) return;
-    var tz = (data && data.profile && data.profile.timeZone) || 'Europe/London';
+    var tz = (data && data.profile && data.profile.timeZone) || 'Europe/Rome';
     var fmt;
     try {
       fmt = new Intl.DateTimeFormat('it-IT', {
@@ -166,8 +166,8 @@
     if (prefersReducedMotion()) return;
     var seen = false;
     try {
-      seen = window.sessionStorage.getItem('minaPrinted') === '1';
-      window.sessionStorage.setItem('minaPrinted', '1');
+      seen = window.sessionStorage.getItem('mtrPortfolioSeen') === '1';
+      window.sessionStorage.setItem('mtrPortfolioSeen', '1');
     } catch (e) {
       seen = false;
     }

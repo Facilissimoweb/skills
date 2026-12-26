@@ -1,13 +1,13 @@
-/* Profilo del portfolio, storie e blocchi secondari delle tessere (in italiano). */
+/* Profilo del portfolio, storie e blocchi delle tessere — M. Teresa Rogani / MTR Design (italiano). */
 window.PORTFOLIO_DATA = {
   profile: {
-    name: 'Mina Ko',
-    firstName: 'MINA',
-    lastName: 'KO',
-    location: 'Londra, UK',
-    timeZone: 'Europe/London',
-    jobTitle: 'Sviluppatrice software',
-    knowsAbout: ['Web Audio', 'Rust', 'TypeScript', 'Motion design'],
+    name: 'M. Teresa Rogani',
+    firstName: 'M. TERESA',
+    lastName: 'ROGANI',
+    location: 'MTR Design',
+    timeZone: 'Europe/Rome',
+    jobTitle: 'Designer e sviluppatrice front-end',
+    knowsAbout: ['UI/UX Design', 'TypeScript', 'Web Audio', 'Motion design', 'CSS'],
     /* Integrazioni opzionali: lascia vuoto per la modalità demo predefinita. */
     githubUsername: '',
     contactEmail: ''
@@ -16,70 +16,70 @@ window.PORTFOLIO_DATA = {
   stories: {
     intro: {
       article: [
-        'Sono la sviluppatrice che i team chiamano quando un’interfaccia è curata nei dettagli ma sembra ancora leggermente fuori tempo.',
-        'Lavoro in autonomia da East London. Quasi ogni giorno mi muovo tra lo schizzo di un designer, la lamentela ostinata di un musicista e un portatile datato che fatica a tenere fluido il browser.',
-        'Una volta una percussionista mi ha confessato di dover fissare il tasto di avvio solo per assicurarsi che il tocco fosse stato registrato. Ora testo chiedendo alle persone di far partire un pattern, distogliere lo sguardo e modificarlo alla cieca.',
-        'Se mi stai valutando per un progetto, apri prima Pocket Tape. Suona un ritmo, leggi come lo scheduler evita la deriva e osserva il compromesso scelto. La sezione Esperienza raccoglie i prodotti più ampi che ho realizzato.'
+        'Sono M. Teresa Rogani: questo è il mio portfolio indipendente dedicato alle mie skill, competenze digitali e sperimentazioni interattive, collegato a MTR Design.',
+        'La struttura raccoglie in tredici tessere il modo in cui unisco progettazione visiva, chiarezza d’interfaccia e sviluppo nel browser.',
+        'Ogni pannello si apre in una scheda leggibile o in una demo reale: puoi testare un sequencer audio a otto step, osservare una forma d’onda parametrica e valutare la fisica di un rimbalzo.',
+        'Per una panoramica rapida apri Lavori scelti oppure esplora la sezione MTR Design per conoscere il legame tra questo spazio personale e lo studio.'
       ],
       blocks: [
-        { type: 'title', text: 'Ciao, sono Mina.' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-        { type: 'topic', label: 'I miei progetti', to: 'work' },
-        { type: 'fact', text: 'East London' },
-        { type: 'topic', label: 'Esperienza', to: 'years' },
+        { type: 'title', text: 'Ciao, sono Teresa.' },
+        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'topic', label: 'Lavori scelti', to: 'work' },
+        { type: 'fact', text: 'MTR Design' },
+        { type: 'topic', label: 'MTR Design', to: 'years' },
         { type: 'topic', label: 'Scrivimi', to: 'hello' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: 'Bassista. Senza fretta.' },
+        { type: 'fact', text: 'Design + Codice' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Cavo telefonico arancione' }
       ]
     },
 
     about: {
       article: [
-        'Il primo apparecchio che ho smontato è stato un registratore a cassette quattro piste del 1998 le cui note basse slittavano continuamente.',
-        'All’inizio davo la colpa alla mia mano sulla tastiera. Poi ho registrato un singolo accordo di synth tenuto fermo, ho alzato completamente le dita e ho sentito l’intonazione oscillare da sola. Ho messo una goccia di vernice su una bobina di plastica e ne ho osservato la rotazione irregolare.',
-        'Dopo aver passato luglio a tendere la cinghia di gomma, l’intonazione si è finalmente stabilizzata. Chi non conosceva quel difetto non lo avrebbe notato, ma io lo sentivo subito. Nel mio primo codice audio ho aggiunto di nuovo una leggera manopola di oscillazione.',
-        'Quello stesso registratore è ancora su una mensola sopra il monitor. Ci incido gli appunti di studio e, ogni tanto, la sua piccola deriva rimane nel mix.'
+        'Questo spazio nasce per raccontare in modo diretto le mie competenze trasversali, affiancando la visione di MTR Design con un archivio snello e indipendente.',
+        'Mi muovo tra progettazione dell’esperienza, tipografia, accessibilità e prototipazione interattiva nel browser, cercando sempre il giusto equilibrio tra cura estetica e resa tecnica.',
+        'Preferisco mostrare il funzionamento concreto piuttosto che elencare aggettivi: per questo le schede integrano esempi testabili da tastiera e da touch, senza passaggi superflui.',
+        'Puoi navigare liberamente tra le tessere per consultare metodo, strumenti, note tecniche e demo operative.'
       ],
       blocks: [
-        { type: 'title', text: 'Primo smontaggio' },
+        { type: 'title', text: 'Chi sono' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
-        { type: 'fact', text: 'Deck del 1998' },
+        { type: 'fact', text: 'M. Teresa Rogani' },
         { type: 'topic', label: 'Pocket Tape', to: 'tape' },
         { type: 'wave', f: 5 },
-        { type: 'topic', label: 'Registrazioni', to: 'off' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-        { type: 'fact', text: 'Quattro piste' },
-        { type: 'fact', text: 'East London' }
+        { type: 'topic', label: 'Laboratorio', to: 'off' },
+        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'fact', text: 'Portfolio indipendente' },
+        { type: 'fact', text: 'MTR Design' }
       ]
     },
 
     craft: {
       article: [
-        'Al primo soundcheck metto un solo comando davanti alla batterista per vedere se lo preme senza pensarci.',
-        'Quando definisco uno strumento, costruisco il ciclo più breve possibile tra l’apertura e il suono. Carico una patch, scelgo una voce e la suono due volte. Collego prima l’audio dal vivo nel browser, poi rifinisco pannelli, cursori e cornice grafica.',
-        'Subito dopo metto da parte il trackpad. Seguo lo spostamento del focus da tastiera, verifico che la barra spaziatrice non attivi due volte un pad e controllo l’arresto con una mano sola. Poi ripeto tutto mentre la pagina ridisegna una forma d’onda fitta.',
-        'Ogni sprint si chiude con una build suonabile, una breve nota sui compromessi fatti e uno script che copre il caso limite più insidioso. Questo argine permette al design di iterare senza riaprire vecchi bug.'
+        'Un buon progetto digitale nasce quando forma, leggibilità e risposta ai comandi lavorano come un unico sistema.',
+        'Progettazione dell’interfaccia|Parto da gerarchia visiva, griglie coerenti e tipografia solida affinché ogni schermata sia chiara fin dal primo sguardo, su desktop come su mobile.',
+        'Interazione e codice|Traduco le scelte grafiche in componenti fluidi, controllabili anche da tastiera e attenti a contrasto, focus e prestazioni.',
+        'Verifica concreta|Ogni prototipo integra solo ciò che serve davvero all’utente, riducendo l’attrito e mantenendo una struttura leggera e semplice da aggiornare.'
       ],
       blocks: [
-        { type: 'title', text: 'Un solo tocco.' },
+        { type: 'title', text: 'Metodo' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Prova un ritmo', to: 'tape' },
         { type: 'fact', text: 'Tab + Invio' },
-        { type: 'topic', label: 'Note sul tempo', to: 'notes' },
-        { type: 'topic', label: 'I miei tool', to: 'stack' },
+        { type: 'topic', label: 'Note tecniche', to: 'notes' },
+        { type: 'topic', label: 'Stack', to: 'stack' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: 'Al soundcheck' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' }
+        { type: 'fact', text: 'Design + Codice' },
+        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' }
       ]
     },
 
     tape: {
       article: [
-        'Volevo un taccuino tascabile per quei brevi istanti tra cogliere un groove per strada e dimenticarlo.',
-        'Ho realizzato un sequencer a otto step che gira direttamente nel browser. Il loop iniziale nasce dal suono di un campanello di bicicletta a un incrocio. La riproduzione usa onde sinusoidali pure, così l’audio parte subito senza scaricare campioni.',
-        'Prova a spegnere lo step quattro e ad accendere il cinque: l’accento si sposta in avanti di un ottavo. Cambia il tempo durante il loop e segui la barra bianca che scorre sotto i pad.',
-        'Il primo prototipo guidava il suono usando i fotogrammi dello schermo, quindi ogni layout pesante faceva inciampare il ritmo. Separare i due orologi ha risolto il problema: i colpi imminenti vengono messi in coda con leggero anticipo, mentre la parte grafica si allinea con naturalezza.'
+        'Pocket Tape è un piccolo laboratorio interattivo che mostra come gestire ritmo e temporizzazione direttamente nel browser.',
+        'È un sequencer a otto step basato su onde sinusoidali pure generate con Web Audio: parte immediatamente senza dover scaricare campioni esterni.',
+        'Prova ad attivare o disattivare i pad e a regolare i battiti al minuto durante la riproduzione, osservando la barra bianca che segue la scansione degli step.',
+        'Separare la coda sonora dall’aggiornamento grafico garantisce una scansione stabile anche quando il browser è impegnato a ridisegnare la pagina.'
       ],
       blocks: [
         { type: 'title', text: 'Pocket Tape' },
@@ -89,24 +89,24 @@ window.PORTFOLIO_DATA = {
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Come funziona', to: 'notes' },
         { type: 'fact', text: 'Web Audio' },
-        { type: 'topic', label: 'Tutti i progetti', to: 'work' },
+        { type: 'topic', label: 'Lavori scelti', to: 'work' },
         { type: 'wave', f: 5 }
       ]
     },
 
     wave: {
       article: [
-        'L’anteprima di un brano doveva stare accanto al titolo su uno schermo da telefono, ma tracciare ogni campione creava un blocco unico.',
-        'Per questo studio ho sostituito l’audio registrato con una formula prevedibile. Ognuna delle 52 barre campiona un seno veloce moltiplicato per un coseno più lento, usando il valore assoluto affinché ogni barra si specchi con precisione dal centro.',
-        'Aumenta il numero di cicli: le increspature rapide si infittiscono lungo la striscia mentre la curva ampia resta stabile grazie all’onda più lenta.',
-        'Questo resta uno studio visivo. In un vero editor audio manterrei il picco più alto per ogni fettina, perché campionare un singolo istante può saltare un colpo secco di rullante tra due barre vicine.'
+        'Signal trasforma una formula matematica leggibile in una striscia grafica SVG nitida a qualsiasi risoluzione.',
+        'Ognuna delle 52 barre campiona una sinusoide veloce modulata da un coseno più lento, usando il valore assoluto affinché ogni elemento resti specchiato rispetto al centro.',
+        'Aumentando il numero di cicli le increspature si infittiscono mentre l’inviluppo esterno conserva il proprio andamento morbido.',
+        'È un esempio di visualizzazione essenziale e reattiva: zero dipendenze esterne, pochi nodi SVG e aggiornamento istantaneo.'
       ],
       blocks: [
         { type: 'title', text: 'Signal' },
         { type: 'control', kind: 'signal' },
         { type: 'stepper', kind: 'cycles' },
         { type: 'fact', text: '52 barre' },
-        { type: 'topic', label: 'Tutti i progetti', to: 'work' },
+        { type: 'topic', label: 'Lavori scelti', to: 'work' },
         { type: 'topic', label: 'Kickflip', to: 'skate' },
         { type: 'code', text: 'sin(x × cicli)' },
         { type: 'topic', label: 'Pocket Tape', to: 'tape' },
@@ -116,10 +116,10 @@ window.PORTFOLIO_DATA = {
 
     work: {
       article: [
-        'Tre esperimenti mirati nel browser che ho progettato e scritto per rispondere a dubbi concreti nati in progetti reali.',
-        'Pocket Tape · 2026|Può un sequencer web mantenere un groove stabile mentre l’interfaccia resta carica? Modifica il ritmo dal vivo, poi apri la nota tecnica per vedere la gestione dei due orologi.',
-        'Kickflip · 2025|Perché una transizione breve può sembrare comunque lenta? Ho fatto atterrare uno skateboard lungo lo stesso arco in tre modi diversi per valutare gli ultimi fotogrammi.',
-        'Signal · 2024|Quanti dettagli audio sopravvivono in una striscia sottile su mobile? Ho distillato due onde incrociate in 52 barre nitide rendendo esplicita la regola di campionamento.'
+        'Tre demo interattive pensate per illustrare in modo pratico competenze di progettazione dell’interazione, temporizzazione audio e grafica vettoriale.',
+        'Pocket Tape|Sequencer a otto step con Web Audio nativo, gestione dei tempi in anticipo e controllo del tempo in diretta.',
+        'Kickflip|Studio sul movimento dedicato a durata del volo e smorzamento dell’atterraggio per confrontare sensazioni fisiche diverse.',
+        'Signal|Forma d’onda parametrica a 52 barre SVG controllata da una funzione trigonometrica semplice e immediata.'
       ],
       blocks: [
         { type: 'title', text: 'Lavori scelti' },
@@ -129,17 +129,17 @@ window.PORTFOLIO_DATA = {
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater in salto' },
         { type: 'topic', label: 'Signal', to: 'wave' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: '2024–26' },
+        { type: 'fact', text: 'Demo live' },
         { type: 'topic', label: 'Contatti', to: 'hello' }
       ]
     },
 
     skate: {
       article: [
-        'Io e un designer continuavamo ad accorciare la durata di un’animazione, ma l’oggetto sembrava comunque pesante all’impatto.',
-        'Ho costruito questo studio sul movimento per isolare ciò che rende scattante un’azione. Ogni salto dura esattamente 480 millisecondi in aria; cambia soltanto l’energia che sopravvive al contatto con il suolo.',
-        'Confronta l’impostazione morbida con quella rigida osservando le ruote mentre toccano la linea. Un seno smorzato definisce ogni rimbalzo e lo smorzamento decide quanto velocemente si esaurisce l’oscillazione residua.',
-        'Mantenere l’intero arco di volo riducendo il rimbalzo superfluo ha dato all’atterraggio peso e nitidezza reali, senza affrettare la rotazione in aria che ci piaceva già.'
+        'Kickflip isola una domanda frequente nel motion design: perché una transizione breve può sembrare comunque lenta?',
+        'Ogni salto dura esattamente 480 millisecondi in aria; ciò che varia è soltanto la quantità di energia residua che sopravvive al contatto con la linea di terra.',
+        'Confronta Morbido, Medio e Rigido osservando il decadimento esponenziale dopo l’impatto e la rapidità con cui il rimbalzo si ferma.',
+        'Controllare separatamente volo e smorzamento permette di regolare il peso percepito di un elemento senza snaturarne il ritmo.'
       ],
       blocks: [
         { type: 'title', text: 'Kickflip' },
@@ -149,38 +149,38 @@ window.PORTFOLIO_DATA = {
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater in salto' },
         { type: 'topic', label: 'Leggi la nota', to: 'spring' },
         { type: 'fact', text: '480 ms' },
-        { type: 'topic', label: 'Tutti i progetti', to: 'work' },
+        { type: 'topic', label: 'Lavori scelti', to: 'work' },
         { type: 'code', text: 'exp(−d × t)' }
       ]
     },
 
     stack: {
       article: [
-        'Queste percentuali rispecchiano un mese tipo dedicato a un campionatore per le prove. La ripartizione cambia in base al livello che richiede attenzione.',
-        'TypeScript · 45%|Definisco insieme il routing dei pad, i tasti rapidi e le modifiche di sessione così clic e scorciatoie da tastiera condividono sempre lo stesso percorso di codice.',
-        'Rust · 30%|Scrivo in Rust il taglio dei campioni e le routine DSP per avere unit test rapidi, poi espongo al browser un ponte WebAssembly essenziale.',
-        'CSS · 15% e Python · 10%|CSS governa la geometria fluida dei pad e gli anelli di focus ben visibili. Piccoli script Python sintetizzano toni di riferimento per verificare la posizione dei picchi disegnati.'
+        'Una sintesi indicativa delle aree tecniche e progettuali esplorate in questo portfolio collegato a MTR Design.',
+        'UI/UX & CSS · 45%|Griglie responsive, gerarchie tipografiche, contrasto, stati di focus leggibili e animazioni misurate con supporto alla riduzione del movimento.',
+        'JavaScript & TypeScript · 30%|Logica interattiva pulita, gestione dello stato senza sovrastrutture inutili e integrazioni API lato browser.',
+        'Web Audio & SVG · 15% + Strumenti · 10%|Sintesi sonora essenziale, grafica vettoriale parametrica e attenzione a prestazioni e compatibilità.'
       ],
       blocks: [
-        { type: 'title', text: 'Il mio stack' },
-        { type: 'meter', value: 45, label: 'TypeScript' },
-        { type: 'meter', value: 30, label: 'Rust' },
-        { type: 'meter', value: 15, label: 'CSS' },
-        { type: 'meter', value: 10, label: 'Python' },
+        { type: 'title', text: 'Competenze' },
+        { type: 'meter', value: 45, label: 'UI/UX & CSS' },
+        { type: 'meter', value: 30, label: 'JS / TypeScript' },
+        { type: 'meter', value: 15, label: 'Web Audio / SVG' },
+        { type: 'meter', value: 10, label: 'Prototipazione' },
         { type: 'topic', label: 'GitHub', to: 'github' },
-        { type: 'topic', label: 'I miei progetti', to: 'work' },
+        { type: 'topic', label: 'Lavori scelti', to: 'work' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: 'Un mese tipo' }
+        { type: 'fact', text: 'Aree chiave' }
       ]
     },
 
     notes: {
       article: [
         'Ritmi stabili nel browser',
-        'A 120 battiti al minuto un ottavo dura 125 millisecondi. Avevo collegato un timer standard per avviare ogni nota e sembrava impeccabile finché non ho trascinato la finestra.',
-        'I timer del thread principale finiscono in coda dietro al lavoro di layout, quindi le note arrivano in ritardo. Evidenziare un pad e attivare il suono nello stesso callback li faceva sembrare sincronizzati anche quando il groove perdeva colpi.',
-        'Pocket Tape controlla ogni 25 millisecondi l’orologio hardware dell’audio cercando gli eventi previsti nei prossimi 110 millisecondi. Il suono viene pianificato con precisione al campione mentre l’evidenziazione visiva si aggiorna al primo frame libero.',
-        'Perché fermare l’anticipo a 110 ms? Una finestra più ampia resiste a blocchi peggiori, ma congela troppi battiti prima che chi suona possa spegnere un pad. Le modifiche dal vivo devono rispondere subito.'
+        'A 120 battiti al minuto un ottavo dura 125 millisecondi. Affidare il suono a un semplice timer del thread principale espone il ritmo a ritardi ogni volta che la pagina aggiorna il layout.',
+        'Se l’audio e la grafica partono nello stesso callback, possono sembrare allineati tra loro pur perdendo regolarità rispetto al tempo reale.',
+        'Pocket Tape controlla ogni 25 millisecondi l’orologio hardware Web Audio cercando gli eventi previsti nei prossimi 110 millisecondi: il suono si schedula in anticipo e il pad si illumina al frame disponibile.',
+        'Una finestra di anticipo compatta assicura robustezza senza bloccare le modifiche dal vivo fatte dall’utente.'
       ],
       blocks: [
         { type: 'title', text: 'Ritmi stabili' },
@@ -197,11 +197,11 @@ window.PORTFOLIO_DATA = {
 
     spring: {
       article: [
-        'Quando un rimbalzo rapido sembra giusto?',
-        'Una volta misuravo la velocità del salto dal decollo fino all’ultimo fotogramma fermo. Uno skater che stava provando la demo ha indicato un istante molto precedente: le ruote erano già a terra mentre il movimento indugiava ancora.',
-        'Ho diviso la curva esattamente al contatto con il suolo. Mezzo arco di seno guida la tavola in aria; all’impatto parte un secondo timer da zero che scala l’altezza del rimbalzo tramite decadimento esponenziale.',
-        'Le modalità morbida e rigida condividono la stessa distanza temporale tra i rimbalzi. Cambia solo l’altezza visibile del secondo salto. Aumentando abbastanza lo smorzamento, il tremolio finale quasi scompare.',
-        'Ora confrontiamo i pesi di atterraggio fianco a fianco prima di tagliare la durata del volo, offrendo al designer un solo parametro pulito da valutare.'
+        'Quando un rimbalzo sembra giusto?',
+        'Nella percezione di un movimento conta spesso più il modo in cui un elemento si arresta che il tempo totale trascorso in aria.',
+        'Separando la curva al punto di contatto, mezzo arco sinusoidale guida il salto mentre un secondo timer governa i rimbalzi tramite decadimento esponenziale.',
+        'Le impostazioni Morbido, Medio e Rigido condividono la stessa frequenza di rimbalzo ma variano lo smorzamento, rendendo evidente quanto l’assestamento cambi il carattere dell’interfaccia.',
+        'Un parametro chiaro aiuta a confrontare varianti in modo rapido e oggettivo.'
       ],
       blocks: [
         { type: 'title', text: 'Atterraggio netto' },
@@ -218,10 +218,10 @@ window.PORTFOLIO_DATA = {
 
     github: {
       article: [
-        'Tre librerie open source che consulto regolarmente quando progetto audio nel browser o strumenti interattivi.',
-        'Tone.js|Studio i meccanismi del suo transport ogni volta che ragiono sulla pianificazione musicale. Pocket Tape chiama direttamente l’orologio nativo Web Audio per mantenere leggero il sorgente a otto step.',
-        'wasm-bindgen|Il mio riferimento abituale per passare fettine audio tra Rust e JavaScript in modo pulito, controllando soprattutto dove avvengono le copie in memoria.',
-        'TypeScript|Mi affido a union discriminate rigorose così ogni comando di sessione ha un gestore esplicito. I link qui aprono direttamente i repository originali di ciascun progetto.'
+        'Tre riferimenti open source utili per approfondire audio nel browser, grafica e tipizzazione rigorosa.',
+        'Tone.js|Riferimento chiaro per studiare transport e temporizzazione musicale nel browser, a complemento delle API Web Audio native.',
+        'wasm-bindgen|Ponte essenziale per integrare moduli ad alte prestazioni in WebAssembly mantenendo interfacce pulite verso JavaScript.',
+        'TypeScript|Strumento fondamentale per rendere espliciti stati, eventi e contratti tra interfaccia e logica applicativa.'
       ],
       blocks: [
         { type: 'title', text: 'Open source' },
@@ -229,77 +229,77 @@ window.PORTFOLIO_DATA = {
         { type: 'wave', f: 5 },
         { type: 'external', label: 'wasm-bindgen', href: 'https://github.com/wasm-bindgen/wasm-bindgen' },
         { type: 'external', label: 'TypeScript', href: 'https://github.com/microsoft/TypeScript' },
-        { type: 'topic', label: 'Il mio stack', to: 'stack' },
+        { type: 'topic', label: 'Stack', to: 'stack' },
         { type: 'topic', label: 'Progetti', to: 'work' },
-        { type: 'fact', text: 'WASM' },
+        { type: 'fact', text: 'Riferimenti' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' }
       ],
       configured: {
         article: [
-          'I tre repository pubblici su cui ho lavorato più di recente.',
-          'Ogni scheda apre il codice dal vivo su GitHub, completo di note sull’architettura e comandi locali per avviare la build in autonomia.',
-          'Per provare subito le demo interattive qui, apri Lavori scelti. La nota sul tempo spiega il doppio orologio di Pocket Tape e quella sul movimento approfondisce l’atterraggio di Kickflip.'
+          'I tre repository pubblici aggiornati più di recente.',
+          'Ogni scheda apre il codice direttamente su GitHub con la documentazione di progetto.',
+          'Per provare subito le demo interattive torna a Lavori scelti.'
         ],
         blocks: [
           { type: 'title', text: 'GitHub' },
           { type: 'repos' },
           { type: 'wave', f: 5 },
-          { type: 'topic', label: 'Il mio stack', to: 'stack' },
-          { type: 'topic', label: 'I miei progetti', to: 'work' },
+          { type: 'topic', label: 'Stack', to: 'stack' },
+          { type: 'topic', label: 'Lavori scelti', to: 'work' },
           { type: 'topic', label: 'Contatti', to: 'hello' },
           { type: 'fact', text: 'Codice sorgente' },
-          { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-          { type: 'fact', text: 'Londra' }
+          { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+          { type: 'fact', text: 'MTR Design' }
         ]
       }
     },
 
     years: {
       article: [
-        'Cinque anni dedicati a creare strumenti nel browser per musicisti: prima in uno studio di prodotto, ora in modo indipendente.',
-        '2024–26 · Sviluppatrice indipendente|In una sala prove il Wi-Fi cadeva continuamente durante le sessioni. Ho progettato un campionatore offline-first con persistenza su IndexedDB, pad tattili e temporizzazione Web Audio. Il nostro test di rilascio era diretto: staccare il cavo, ricaricare la scheda e continuare a suonare.',
-        '2021–24 · Front-end engineer|Ho realizzato editor multitraccia per forme d’onda e stanze di ascolto sincronizzate, collaborando con i designer affinché i musicisti potessero delimitare i loop da tastiera e condividere timestamp precisi in diretta.',
-        'Nel prossimo progetto mi piacerebbe contribuire a plasmare uno strumento audio o un editor creativo dal primo schizzo d’interazione fino al lancio.'
+        'Questo portfolio nasce come spazio personale e indipendente di M. Teresa Rogani, collegato al percorso creativo e progettuale di MTR Design.',
+        'Obiettivo del sito|Offrire una vetrina agile e leggibile dedicata alle competenze operative: struttura visiva, cura tipografica, accessibilità e interazioni nel browser.',
+        'Connessione con MTR Design|Le idee esplorate in questi laboratori alimentano identità visive, prototipi digitali e interfacce su misura pensate per comunicare con chiarezza.',
+        'Se vuoi confrontarti su un progetto o approfondire le mie competenze, usa la scheda Dimmi ciao per salvare o preparare un messaggio.'
       ],
       blocks: [
-        { type: 'title', text: '21—26' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-        { type: 'fact', text: 'Indipendente' },
-        { type: 'topic', label: 'I miei lavori', to: 'work' },
+        { type: 'title', text: 'MTR Design' },
+        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
+        { type: 'fact', text: 'M. Teresa Rogani' },
+        { type: 'topic', label: 'Lavori scelti', to: 'work' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
         { type: 'topic', label: 'Scrivimi', to: 'hello' },
-        { type: 'fact', text: 'Londra, UK' },
-        { type: 'topic', label: 'Il mio stack', to: 'stack' },
+        { type: 'fact', text: 'Spazio indipendente' },
+        { type: 'topic', label: 'Stack', to: 'stack' },
         { type: 'wave', f: 5 }
       ]
     },
 
     off: {
       article: [
-        'Sul bus notturno verso casa mi annoto i suoni della strada che vorrei campionare, anche se i momenti più nitidi svaniscono quasi sempre prima del ritorno.',
-        'Lunedì · Mare Street|Un autobus a due piani è passato sopra una grata di ferro vibrante: prima un tonfo sordo, poi uno scatto metallico nitido. Ho aspettato il bus successivo e li ho registrati entrambi.',
-        'Mercoledì · Un cavo telefonico|Ho appoggiato un’estremità contro il corpo del basso e ho pizzicato la spirale arancione con una matita. Il pickup ha catturato una lunga risonanza elastica impercettibile a orecchio nudo.',
-        'Venerdì · Tre campanelli di bici|Ho battuto il loro ritmo irregolare dentro Pocket Tape tornando a casa. Il synth suona sinusoidi pure, ma quella pausa prima del terzo trillo rispecchia esattamente il mio ricordo.'
+        'Accanto ai progetti principali, mi piace coltivare piccoli esperimenti rapidi che tengono allenato l’occhio e l’ascolto.',
+        'Griglie editoriali|Esplorazioni ispirate a poster e pubblicazioni stampate, tradotte in layout flessibili che restano leggibili su qualsiasi schermo.',
+        'Micro-interazioni|Prove brevi su transizioni, stati di focus e ritmo dei comandi per rendere ogni gesto naturale e prevedibile.',
+        'Suono e luce|Riferimenti visivi e sonori che aiutano a dare personalità agli oggetti digitali senza appesantire l’esperienza.'
       ],
       blocks: [
-        { type: 'title', text: 'Fuori orario' },
+        { type: 'title', text: 'Laboratorio' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Cavo telefonico arancione' },
-        { type: 'fact', text: 'Mare Street' },
+        { type: 'fact', text: 'Ispirazioni' },
         { type: 'topic', label: 'Suona il loop', to: 'tape' },
         { type: 'wave', f: 5 },
-        { type: 'topic', label: 'Primo smontaggio', to: 'about' },
+        { type: 'topic', label: 'Chi sono', to: 'about' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Lettore Pocket Tape' },
-        { type: 'fact', text: 'East London' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' }
+        { type: 'fact', text: 'MTR Design' },
+        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' }
       ]
     },
 
     hello: {
       article: [
-        'Raccontami cosa bisogna suonare o costruire e dove l’interfaccia rallenta chi la usa.',
-        'Un buon messaggio iniziale potrebbe essere: “La nostra batterista riesce ad avviare i loop con il mouse, ma ha bisogno di entrambe le mani libere. Possiamo prototipare un pedale prima delle prove di maggio?”',
-        'Indica i dispositivi o browser di destinazione, chi fa parte del team e le eventuali tempistiche di lancio. Condividere un primo prototipo o un budget indicativo mi aiuta a proporti un primo passo concreto.',
-        'Vivo a Londra e sono disponibile sia per prototipi mirati sia per collaborazioni di sviluppo più lunghe.'
+        'Raccontami il progetto, la competenza che stai cercando o l’idea su cui vorresti confrontarti.',
+        'Per iniziare in modo concreto puoi indicare l’obiettivo principale, i dispositivi di riferimento e le tempistiche desiderate.',
+        'Quando il contatto email non è configurato in locale, il modulo lavora in modalità demo e salva una bozza di testo sul tuo dispositivo senza inviare dati all’esterno.',
+        'Grazie per aver esplorato il portfolio indipendente di M. Teresa Rogani, collegato a MTR Design.'
       ],
       blocks: [
         { type: 'title', text: 'Dimmi ciao' },
@@ -308,8 +308,8 @@ window.PORTFOLIO_DATA = {
         { type: 'submit' },
         { type: 'status' },
         { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Cavo telefonico arancione' },
-        { type: 'fact', text: 'Londra, UK' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
+        { type: 'fact', text: 'MTR Design' },
+        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Ritratto creativo rappresentativo del portfolio' },
         { type: 'wave', f: 5 }
       ]
     }

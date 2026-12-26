@@ -241,7 +241,8 @@ input, textarea, a {
 
 /* 0 intro */
 .intro-big {
-  font-size: min(45cqw, 34cqh);
+  font-size: min(22.5cqw, 24cqh);
+  line-height: 0.96;
 }
 
 .burst {
